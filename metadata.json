@@ -1,0 +1,6 @@
+{
+  "name": "Ombotics — Robotics & Automation",
+  "description": "Ombotics delivers robotics kits, 3D printing, workshops, humanoid robotics, and full automation solutions across India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
