@@ -270,12 +270,7 @@ export const TEAM_MEMBERS: TeamMember[] = [
     name: 'Sujal Panchal',
     bio: "Robotics engineer and innovator driving Ombotics' vision of accessible, world-class automation.",
   },
-  {
-    initials: 'AM',
-    role: 'Co-Founder',
-    name: 'Aaditya Mulewa',
-    bio: "Co-leading Ombotics' growth, partnerships, and cutting-edge robotics research initiatives.",
-  },
+  
 ];
 
 export const HERO_IMAGE_PATH = '/src/assets/images/hero_robotic_arm_1796540679049.jpg';

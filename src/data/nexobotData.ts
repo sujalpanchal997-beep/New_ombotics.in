@@ -136,13 +136,7 @@ export const OMBOTICS_TEAM = [
     name: 'Sujal Panchal',
     bio: "Robotics engineer and innovator driving Ombotics' vision of accessible, world-class automation.",
   },
-  {
-    initials: 'AM',
-    role: 'Co-Founder',
-    name: 'Aaditya Mulewa',
-    bio: "Co-leading Ombotics' growth, partnerships, and cutting-edge robotics research initiatives.",
-  },
-];
+  ];
 
 export const OMBOTICS_SPECS = [
   { label: 'Founded', value: '2024' },
