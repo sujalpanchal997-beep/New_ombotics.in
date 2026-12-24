@@ -219,9 +219,9 @@ export function formatPrice(amount: number): string {
 
 export const SHOP_PRODUCTS: ShopProduct[] = [
   {
-    id: 'om-smart-rover-pro',
-    sku: 'OMB-KIT-PRO',
-    name: 'Ombotics Autonomous Rover Pro Kit',
+    id: 'obticle avoid kit with line follower (LFR)',
+    sku: 'OMB-KIT-PRO-OLFR',
+    name: 'OM botics obticle avoid kit with line follower (LFR)',
     category: 'Robotics Kits',
     price: 2999,
     mrp: 4499,
