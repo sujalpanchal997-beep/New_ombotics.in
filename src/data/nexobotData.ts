@@ -146,7 +146,7 @@ export const OMBOTICS_SPECS = [
 ];
 
 export const IMAGES = {
-  xyroKit: '/src/assets/images/nexobot_xyro_kit_1796540986907.jpg',
+  xyroKit: 'src/assets/images/Gemini_Generated_Image_a6f73edf9206ede0.png',
   woodenSolar: '/src/assets/images/nexobot_wooden_solar_kit_1796540986660.jpg',
   sensorsModules: '/src/assets/images/nexobot_sensors_modules_1796540987483.jpg',
   stemLabBanner: '/src/assets/images/nexobot_stem_lab_banner_1796540987692.jpg',
