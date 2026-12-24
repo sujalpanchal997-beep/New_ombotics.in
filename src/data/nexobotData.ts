@@ -152,9 +152,9 @@ export const IMAGES = {
   stemLabBanner: '/src/assets/images/nexobot_stem_lab_banner_1796540987692.jpg',
   roboticsKit: '/src/assets/images/product_robotics_kit_1796540680513.jpg',
   componentsMcu: '/src/assets/images/product_components_mcu_1796540681222.jpg',
-  printing3d: '/src/assets/images/product_3d_printing_1796540680287.jpg',
-  roboticArm: '/src/assets/images/hero_robotic_arm_1796540679049.jpg',
-  workshopLab: '/src/assets/images/workshop_robotics_lab_1796540680032.jpg',
+  printing3d: 'src/assets/images/WhatsApp Image 2026-12-25 at 00.00.22.jpeg',
+  roboticArm: 'src/assets/images/WhatsApp Image 2026-12-25 at 00.00.22.jpeg',
+  workshopLab: 'src/assets/images/WhatsApp Image 2026-12-25 at 00.00.22.jpeg',
 };
 
 export type ShopCategory =
