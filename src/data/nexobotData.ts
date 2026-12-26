@@ -205,7 +205,7 @@ export interface ShopProduct {
   mrp: number;
   inStock: boolean;
   isFeatured?: boolean;
-  isNew?: boolean;
+  isNew?: boolean; 
   shortDesc: string;
   fullDesc: string;
   specs: { label: string; value: string }[];
