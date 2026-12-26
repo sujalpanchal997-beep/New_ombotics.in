@@ -158,8 +158,18 @@ export const IMAGES = {
   Arduinouno: 'src/assets/images/arduinosmd.avif',
   esp8266: 'src/assets/images/esp8266.jpg',
   esp32: 'src/assets/images/esp32',
-  arduinonano: '',
-  stm32: '',
+  arduinonano: 'src/assets/images/arduinonano.webp',
+  stm32: 'src/assets/images/stm32.webp',
+  DHT11: 'src/assets/images/DHT11.webp',
+  Ultrasonic: 'src/assets/images/ultrasonic.webp',
+  Irsensor: 'src/assets/images/irsensor.webp',
+  relay1ch: 'src/assets/images/relay1ch.webp',
+  soilsensor: 'src/assets/images/soilsensor.webp',
+  pirsensor: 'src/assets/images/pir.webp',
+  voltagesensor: 'src/assets/images/voltagesensor.webp',
+  oled0.96: 'src/assets/images/0.96oled.webp',
+  oled1.3: 'src/assets/images/1.3oled.webp',
+  currentsensor: 'src/assets/images/currentsensor.webp',
 };
 
 export type ShopCategory =
@@ -350,7 +360,7 @@ export const SHOP_PRODUCTS: ShopProduct[] = [
     shortDesc: 'Compact ATmega328P board suitable for breadboard-based robotics projects.',
     fullDesc: 'Nano V3.0-style ATmega328P board. USB connector type may vary by batch; confirm before ordering.',
     specs: [{ label: 'MCU', value: 'ATmega328P' }, { label: 'Logic', value: '5V' }, { label: 'Clock', value: '16 MHz' }, { label: 'I/O', value: '14 digital, 8 analog (typical Nano layout)' }],
-    boxContents: ['1x Arduino Nano V3.0-compatible board'], image: IMAGES.componentsMcu, createdOrder: 12,
+    boxContents: ['1x Arduino Nano V3.0-compatible board'], image: IMAGES.arduinonano, createdOrder: 12,
   },
   {
     id: 'ombotics-stm32-board', sku: 'OMB-DEV-STM32',
@@ -359,7 +369,7 @@ export const SHOP_PRODUCTS: ShopProduct[] = [
     shortDesc: '32-bit ARM microcontroller development board for embedded systems learning.',
     fullDesc: 'Indicative price for a basic STM32 development board. Exact STM32 family, board model and pinout must be confirmed before purchase.',
     specs: [{ label: 'Platform', value: 'STM32 ARM Cortex-M family' }, { label: 'Logic', value: 'Board-dependent, commonly 3.3V' }, { label: 'Programming', value: 'Model-dependent' }, { label: 'Use', value: 'Embedded systems' }],
-    boxContents: ['1x STM32 development board (model to be confirmed)'], image: IMAGES.componentsMcu, createdOrder: 11,
+    boxContents: ['1x STM32 development board (model to be confirmed)'], image: IMAGES.stm32, createdOrder: 11,
   },
 
   // SENSORS & MODULES — common module prices from the saved component list; marked estimates where not listed.
@@ -370,7 +380,7 @@ export const SHOP_PRODUCTS: ShopProduct[] = [
     shortDesc: 'Basic digital temperature and humidity sensor module for weather and IoT projects.',
     fullDesc: 'DHT11 sensor module. Readings and accuracy are suitable for basic learning and non-critical monitoring.',
     specs: [{ label: 'Supply', value: '3–5V (module dependent)' }, { label: 'Measures', value: 'Temperature and humidity' }, { label: 'Interface', value: 'Single-wire digital' }],
-    boxContents: ['1x DHT11 sensor module'], image: IMAGES.sensorsModules, createdOrder: 10,
+    boxContents: ['1x DHT11 sensor module'], image: IMAGES.DHT11, createdOrder: 10,
   },
   {
     id: 'ombotics-hcsr04', sku: 'OMB-SNS-HCSR04',
@@ -379,7 +389,7 @@ export const SHOP_PRODUCTS: ShopProduct[] = [
     shortDesc: 'Ultrasonic distance sensor for obstacle detection and ranging projects.',
     fullDesc: 'Common HC-SR04 module. Typical stated range is approximately 2–400 cm; actual readings depend on target and environment.',
     specs: [{ label: 'Supply', value: '5V' }, { label: 'Range', value: 'Approx. 2–400 cm' }, { label: 'Interface', value: 'TRIG / ECHO' }],
-    boxContents: ['1x HC-SR04 ultrasonic module'], image: IMAGES.sensorsModules, createdOrder: 9,
+    boxContents: ['1x HC-SR04 ultrasonic module'], image: IMAGES.Ultrasonic, createdOrder: 9,
   },
   {
     id: 'ombotics-ir-sensor', sku: 'OMB-SNS-IR',
@@ -388,7 +398,7 @@ export const SHOP_PRODUCTS: ShopProduct[] = [
     shortDesc: 'Infrared detection module for line follower and obstacle sensing experiments.',
     fullDesc: 'FC-51-style IR module. Detection distance and sensitivity depend on adjustment and surface conditions.',
     specs: [{ label: 'Supply', value: '3.3–5V (module dependent)' }, { label: 'Output', value: 'Digital' }, { label: 'Adjustment', value: 'On-board potentiometer (model dependent)' }],
-    boxContents: ['1x IR sensor module'], image: IMAGES.sensorsModules, createdOrder: 8,
+    boxContents: ['1x IR sensor module'], image: IMAGES.Irsensor, createdOrder: 8,
   },
   {
     id: 'ombotics-relay-1ch', sku: 'OMB-MOD-RELAY1',
@@ -397,7 +407,7 @@ export const SHOP_PRODUCTS: ShopProduct[] = [
     shortDesc: 'One-channel relay module for low-voltage automation and switching demonstrations.',
     fullDesc: 'Indicative price. Check relay contact rating, isolation and trigger polarity on the supplied board. Mains wiring should be handled by a qualified person.',
     specs: [{ label: 'Coil voltage', value: '5V' }, { label: 'Channels', value: '1' }, { label: 'Control', value: 'Logic input; board dependent' }],
-    boxContents: ['1x 5V 1-channel relay module'], image: IMAGES.sensorsModules, createdOrder: 7,
+    boxContents: ['1x 5V 1-channel relay module'], image: IMAGES.relay1ch, createdOrder: 7,
   },
   {
     id: 'ombotics-soil-sensor', sku: 'OMB-SNS-SOIL',
@@ -406,7 +416,7 @@ export const SHOP_PRODUCTS: ShopProduct[] = [
     shortDesc: 'Soil moisture sensing module for smart irrigation and agriculture projects.',
     fullDesc: 'YL-69-style resistive soil moisture sensor with comparator board. Corrosion can occur over time with resistive probes.',
     specs: [{ label: 'Supply', value: '3.3–5V' }, { label: 'Output', value: 'Analog / digital (board dependent)' }, { label: 'Use', value: 'Soil moisture detection' }],
-    boxContents: ['1x soil probe', '1x comparator/interface board'], image: IMAGES.sensorsModules, createdOrder: 6,
+    boxContents: ['1x soil probe', '1x comparator/interface board'], image: IMAGES.soilsensor, createdOrder: 6,
   },
   {
     id: 'ombotics-pir-sensor', sku: 'OMB-SNS-PIR',
@@ -415,7 +425,7 @@ export const SHOP_PRODUCTS: ShopProduct[] = [
     shortDesc: 'Passive infrared motion detection module for security and automation projects.',
     fullDesc: 'HC-SR501-style PIR module with adjustable sensitivity and delay (module revision dependent).',
     specs: [{ label: 'Supply', value: 'Typically 5V' }, { label: 'Output', value: 'Digital HIGH / LOW' }, { label: 'Use', value: 'Motion detection' }],
-    boxContents: ['1x PIR motion sensor module'], image: IMAGES.sensorsModules, createdOrder: 5,
+    boxContents: ['1x PIR motion sensor module'], image: IMAGES.pirsensor, createdOrder: 5,
   },
   {
     id: 'ombotics-voltage-sensor', sku: 'OMB-MOD-VOLT',
@@ -424,7 +434,7 @@ export const SHOP_PRODUCTS: ShopProduct[] = [
     shortDesc: 'Resistive voltage divider module for microcontroller voltage-monitoring experiments.',
     fullDesc: 'Indicative price for a common voltage-divider sensor board. Verify its maximum input voltage and divider ratio before connecting it.',
     specs: [{ label: 'Type', value: 'Resistive voltage divider' }, { label: 'Output', value: 'Analog' }, { label: 'Use', value: 'DC voltage monitoring' }],
-    boxContents: ['1x voltage sensor module'], image: IMAGES.sensorsModules, createdOrder: 4,
+    boxContents: ['1x voltage sensor module'], image: IMAGES.voltagesensor, createdOrder: 4,
   },
   {
     id: 'ombotics-relay-2ch', sku: 'OMB-MOD-RELAY2',
@@ -433,7 +443,7 @@ export const SHOP_PRODUCTS: ShopProduct[] = [
     shortDesc: 'Two-channel relay module for switching two independent low-voltage loads.',
     fullDesc: 'Indicative price. Confirm contact rating, trigger logic and isolation on the exact board. Mains wiring should be handled by a qualified person.',
     specs: [{ label: 'Coil voltage', value: '5V' }, { label: 'Channels', value: '2' }, { label: 'Control', value: 'Logic inputs; board dependent' }],
-    boxContents: ['1x 5V 2-channel relay module'], image: IMAGES.sensorsModules, createdOrder: 3,
+    boxContents: ['1x 5V 2-channel relay module'], image: IMAGES.relay1ch, createdOrder: 3,
   },
   {
     id: 'ombotics-oled-096', sku: 'OMB-DSP-OLED096',
@@ -442,7 +452,7 @@ export const SHOP_PRODUCTS: ShopProduct[] = [
     shortDesc: 'Compact OLED display for sensor readings, robot status and embedded UI projects.',
     fullDesc: 'Common 0.96-inch 128×64 OLED module, typically using SSD1306 controller and I²C interface. Confirm interface and address before coding.',
     specs: [{ label: 'Size', value: '0.96 inch' }, { label: 'Resolution', value: '128 × 64' }, { label: 'Interface', value: 'Typically I²C' }, { label: 'Logic', value: 'Module dependent, commonly 3.3–5V' }],
-    boxContents: ['1x 0.96-inch OLED module'], image: IMAGES.sensorsModules, createdOrder: 2,
+    boxContents: ['1x 0.96-inch OLED module'], image: IMAGES.oled0.96, createdOrder: 2,
   },
   {
     id: 'ombotics-oled-13', sku: 'OMB-DSP-OLED13',
@@ -451,7 +461,7 @@ export const SHOP_PRODUCTS: ShopProduct[] = [
     shortDesc: 'Larger OLED display for embedded dashboards and robotics status screens.',
     fullDesc: 'Indicative price for a common 1.3-inch OLED module. Controller, resolution, interface and supply voltage vary by batch; confirm before ordering.',
     specs: [{ label: 'Size', value: '1.3 inch' }, { label: 'Display', value: 'OLED; resolution/model dependent' }, { label: 'Interface', value: 'I²C or SPI, model dependent' }],
-    boxContents: ['1x 1.3-inch OLED module (model to be confirmed)'], image: IMAGES.sensorsModules, createdOrder: 1,
+    boxContents: ['1x 1.3-inch OLED module (model to be confirmed)'], image: IMAGES.oled1.3, createdOrder: 1,
   },
   {
     id: 'ombotics-current-sensor', sku: 'OMB-SNS-CURRENT',
@@ -460,7 +470,7 @@ export const SHOP_PRODUCTS: ShopProduct[] = [
     shortDesc: 'Current measurement module for DC load monitoring and energy projects.',
     fullDesc: 'Indicative price for an ACS712-style current sensor. Select the correct current range (5A, 20A or 30A variant) for the application.',
     specs: [{ label: 'Sensor family', value: 'ACS712 type (variant dependent)' }, { label: 'Output', value: 'Analog voltage' }, { label: 'Use', value: 'Current and load monitoring' }],
-    boxContents: ['1x current sensor module; range to be confirmed'], image: IMAGES.sensorsModules, createdOrder: 0,
+    boxContents: ['1x current sensor module; range to be confirmed'], image: IMAGES.currentsensor, createdOrder: 0,
   },
 ];
 
