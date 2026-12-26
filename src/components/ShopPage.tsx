@@ -302,7 +302,7 @@ export function ShopPage({
               Home
             </button>
             <ChevronRight className="w-3.5 h-3.5" />
-            <span className="text-[#181715] font-medium">Components</span>
+            <span className="text-[#181715] font-medium">Shop</span>
             {selectedCategory !== 'All Products' && (
               <>
                 <ChevronRight className="w-3.5 h-3.5" />
@@ -321,8 +321,7 @@ export function ShopPage({
                 className="font-display text-3xl sm:text-4xl font-bold tracking-tight text-[#181715]"
               />
               <p className="mt-2 text-sm sm:text-base text-[#5C574E] max-w-2xl">
-                Explore Ombotics robotics kits, ready-made builds, custom 3D printing
-                services, sensors, and development boards shipped pan-India.
+                Shop OM BOTICS robotics kits, ready-made projects, 3D printing, development boards, and sensors & modules. Prices shown are indicative; confirm availability before ordering.
               </p>
               <div className="mt-4">
                 <ScrollDownCue
@@ -339,7 +338,7 @@ export function ShopPage({
                 type="search"
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
-                placeholder="Search Rover, Arduino, Arm..."
+                placeholder="Search kits, ESP32, sensors..."
                 aria-label="Search shop products"
                 className="w-full pl-9 pr-3 py-2.5 text-sm bg-white border border-[#D5CCB8] rounded-lg text-[#181715] placeholder:text-[#8E8779] focus:outline-none focus:ring-2 focus:ring-[#1E3A8A]"
               />
