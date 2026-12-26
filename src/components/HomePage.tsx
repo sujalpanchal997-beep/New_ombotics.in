@@ -19,7 +19,6 @@ import {
   Printer,
   Settings,
   Tag,
-  Wrench,
 } from 'lucide-react';
 import {
   HERO_METRICS,
@@ -74,7 +73,7 @@ const HERO_BANNERS = [
     headlineHighlight: '6-DOF Articulated Robotics',
     caption: 'Factory-calibrated manipulator arms for demos, competitions, and industrial R&D.',
     image: IMAGES.roboticArm,
-    productId: 'ombotics-6dof-arm',
+    productId: 'ombotics-ultrasonic-distance-project',
   },
   {
     id: 'banner-diy-kits',
@@ -84,7 +83,7 @@ const HERO_BANNERS = [
     headlineHighlight: 'Autonomous Rover Pro Kit',
     caption: '30+ guided Arduino robotics builds engineered for students, makers, and clubs.',
     image: IMAGES.xyroKit,
-    productId: 'om-smart-rover-pro',
+    productId: 'ombotics-first-step-kit',
   },
   {
     id: 'banner-3d-printing',
@@ -94,7 +93,7 @@ const HERO_BANNERS = [
     headlineHighlight: 'Custom Parts Printed to Spec',
     caption: 'Send your STL or STEP file and get high-tolerance brackets, gears, and enclosures.',
     image: IMAGES.printing3d,
-    productId: 'ombotics-fdm-resin-print',
+    productId: 'ombotics-3d-printing-service',
   },
   {
     id: 'banner-workshops',
@@ -104,7 +103,7 @@ const HERO_BANNERS = [
     headlineHighlight: '50+ Lab Sessions Conducted',
     caption: 'Curriculum-aligned robotics bootcamps for schools, colleges, and enterprise teams.',
     image: IMAGES.workshopLab,
-    productId: 'ombotics-starter-kit',
+    productId: 'ombotics-first-step-kit',
   },
 ];
 
@@ -143,18 +142,6 @@ const CATEGORY_CARDS: {
     tagline: 'Ultrasonic, IR, Display & Relays',
     image: IMAGES.sensorsModules,
     icon: CircuitBoard,
-  },
-  {
-    title: 'Motors & Drivers',
-    tagline: 'L298N, Metal-Gear Servos & DC',
-    image: IMAGES.roboticsKit,
-    icon: Settings,
-  },
-  {
-    title: 'Mechanical & Tools',
-    tagline: '2WD Steel Chassis & Bench Tools',
-    image: IMAGES.woodenSolar,
-    icon: Wrench,
   },
 ];
 
