@@ -15,7 +15,7 @@ export const OMBOTICS_INFO = {
   reach: 'Pan-India',
   mode: 'B2C + B2B',
   founder: 'Sujal Panchal',
-  coFounder: 'Aaditya Mulewa',
+  
 };
 
 // Keep backwards-compatible export alias for modular components
@@ -155,7 +155,7 @@ export const IMAGES = {
   printing3d: '/src/assets/images/product_3d_printing_1796540680287.jpg',
   roboticArm: '/src/assets/images/hero_robotic_arm_1796540679049.jpg',
   workshopLab: '/src/assets/images/workshop_robotics_lab_1796540680032.jpg',
-  Arduinouno: '/src/assets/images/workshop_robotics_lab_1796540680032.jpg',
+  Arduinouno: 'src/assets/images/esp8266.jpg',
 };
 
 export type ShopCategory =
@@ -315,16 +315,16 @@ export const SHOP_PRODUCTS: ShopProduct[] = [
   {
     id: 'ombotics-arduino-uno-smd', sku: 'OMB-DEV-UNO-SMD',
     name: 'Arduino UNO R3 SMD Board', category: 'Development Boards',
-    price: 500, mrp: 500, inStock: true,
+    price: 230, mrp: 899, inStock: true,
     shortDesc: 'ATmega328P development board for Arduino learning, robotics and embedded projects.',
     fullDesc: 'UNO-format microcontroller board. Confirm USB interface and exact board revision before ordering.',
     specs: [{ label: 'MCU', value: 'ATmega328P' }, { label: 'Logic', value: '5V' }, { label: 'Clock', value: '16 MHz' }, { label: 'I/O', value: '14 digital, 6 analog (UNO layout)' }],
-    boxContents: ['1x Arduino UNO R3 SMD-compatible board'], image: IMAGES.componentsMcu, createdOrder: 15,
+    boxContents: ['1x Arduino UNO R3 SMD-compatible board'], image: IMAGES.Arduinouno, createdOrder: 15,
   },
   {
     id: 'ombotics-esp8266-nodemcu', sku: 'OMB-DEV-ESP8266',
     name: 'ESP8266 NodeMCU Development Board', category: 'Development Boards',
-    price: 350, mrp: 350, inStock: true,
+    price: 280, mrp: 599, inStock: true,
     shortDesc: 'WiFi-enabled microcontroller board for IoT and web-controlled projects.',
     fullDesc: 'NodeMCU ESP8266 board for wireless sensor nodes, web servers and basic IoT prototypes.',
     specs: [{ label: 'MCU', value: 'ESP8266' }, { label: 'Wireless', value: '2.4 GHz WiFi' }, { label: 'Logic', value: '3.3V' }, { label: 'Use', value: 'IoT and web control' }],
@@ -333,7 +333,7 @@ export const SHOP_PRODUCTS: ShopProduct[] = [
   {
     id: 'ombotics-esp32-devkit', sku: 'OMB-DEV-ESP32',
     name: 'ESP32 DevKit Development Board', category: 'Development Boards',
-    price: 500, mrp: 500, inStock: true, isFeatured: true,
+    price: 450, mrp: 700, inStock: true, isFeatured: true,
     shortDesc: 'WiFi and Bluetooth microcontroller board for robotics and IoT applications.',
     fullDesc: 'ESP32-WROOM-32 DevKit-style board. Exact pin count and USB interface depend on board revision.',
     specs: [{ label: 'Module', value: 'ESP32-WROOM-32' }, { label: 'Wireless', value: 'WiFi + Bluetooth' }, { label: 'Logic', value: '3.3V' }, { label: 'Use', value: 'IoT and robotics' }],
@@ -342,7 +342,7 @@ export const SHOP_PRODUCTS: ShopProduct[] = [
   {
     id: 'ombotics-arduino-nano', sku: 'OMB-DEV-NANO',
     name: 'Arduino Nano V3.0 Board', category: 'Development Boards',
-    price: 200, mrp: 200, inStock: true,
+    price: 200, mrp: 300, inStock: true,
     shortDesc: 'Compact ATmega328P board suitable for breadboard-based robotics projects.',
     fullDesc: 'Nano V3.0-style ATmega328P board. USB connector type may vary by batch; confirm before ordering.',
     specs: [{ label: 'MCU', value: 'ATmega328P' }, { label: 'Logic', value: '5V' }, { label: 'Clock', value: '16 MHz' }, { label: 'I/O', value: '14 digital, 8 analog (typical Nano layout)' }],
@@ -351,7 +351,7 @@ export const SHOP_PRODUCTS: ShopProduct[] = [
   {
     id: 'ombotics-stm32-board', sku: 'OMB-DEV-STM32',
     name: 'STM32 Development Board', category: 'Development Boards',
-    price: 450, mrp: 450, inStock: true,
+    price: 450, mrp: 950, inStock: false,
     shortDesc: '32-bit ARM microcontroller development board for embedded systems learning.',
     fullDesc: 'Indicative price for a basic STM32 development board. Exact STM32 family, board model and pinout must be confirmed before purchase.',
     specs: [{ label: 'Platform', value: 'STM32 ARM Cortex-M family' }, { label: 'Logic', value: 'Board-dependent, commonly 3.3V' }, { label: 'Programming', value: 'Model-dependent' }, { label: 'Use', value: 'Embedded systems' }],
