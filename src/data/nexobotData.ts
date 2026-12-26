@@ -155,7 +155,11 @@ export const IMAGES = {
   printing3d: '/src/assets/images/product_3d_printing_1796540680287.jpg',
   roboticArm: '/src/assets/images/hero_robotic_arm_1796540679049.jpg',
   workshopLab: '/src/assets/images/workshop_robotics_lab_1796540680032.jpg',
-  Arduinouno: 'src/assets/images/esp8266.jpg',
+  Arduinouno: 'src/assets/images/arduinosmd.avif',
+  esp8266: 'src/assets/images/esp8266.jpg',
+  esp32: 'src/assets/images/esp32',
+  arduinonano: '',
+  stm32: '',
 };
 
 export type ShopCategory =
@@ -328,7 +332,7 @@ export const SHOP_PRODUCTS: ShopProduct[] = [
     shortDesc: 'WiFi-enabled microcontroller board for IoT and web-controlled projects.',
     fullDesc: 'NodeMCU ESP8266 board for wireless sensor nodes, web servers and basic IoT prototypes.',
     specs: [{ label: 'MCU', value: 'ESP8266' }, { label: 'Wireless', value: '2.4 GHz WiFi' }, { label: 'Logic', value: '3.3V' }, { label: 'Use', value: 'IoT and web control' }],
-    boxContents: ['1x ESP8266 NodeMCU board'], image: IMAGES.componentsMcu, createdOrder: 14,
+    boxContents: ['1x ESP8266 NodeMCU board'], image: IMAGES.esp8266, createdOrder: 14,
   },
   {
     id: 'ombotics-esp32-devkit', sku: 'OMB-DEV-ESP32',
@@ -337,7 +341,7 @@ export const SHOP_PRODUCTS: ShopProduct[] = [
     shortDesc: 'WiFi and Bluetooth microcontroller board for robotics and IoT applications.',
     fullDesc: 'ESP32-WROOM-32 DevKit-style board. Exact pin count and USB interface depend on board revision.',
     specs: [{ label: 'Module', value: 'ESP32-WROOM-32' }, { label: 'Wireless', value: 'WiFi + Bluetooth' }, { label: 'Logic', value: '3.3V' }, { label: 'Use', value: 'IoT and robotics' }],
-    boxContents: ['1x ESP32 DevKit board'], image: IMAGES.componentsMcu, createdOrder: 13,
+    boxContents: ['1x ESP32 DevKit board'], image: IMAGES.esp32, createdOrder: 13,
   },
   {
     id: 'ombotics-arduino-nano', sku: 'OMB-DEV-NANO',
