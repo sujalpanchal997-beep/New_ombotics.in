@@ -155,6 +155,7 @@ export const IMAGES = {
   printing3d: '/src/assets/images/product_3d_printing_1796540680287.jpg',
   roboticArm: '/src/assets/images/hero_robotic_arm_1796540679049.jpg',
   workshopLab: '/src/assets/images/workshop_robotics_lab_1796540680032.jpg',
+  Arduinouno: '/src/assets/images/workshop_robotics_lab_1796540680032.jpg',
 };
 
 export type ShopCategory =
