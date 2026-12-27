@@ -190,6 +190,8 @@ export const IMAGES = {
   oled096: '/src/assets/images/0.96oled.webp',
   oled13: '/src/assets/images/1.3oled.webp',
   currentsensor: '/src/assets/images/currentsensor.webp',
+  ultrasonicdistanceproject: 'src/assets/images/ultrasonicdistanceproject.webp',
+  bambulab: 'src/assets/images/bambulaba1.jpg',
 };
 
 // SHOP CATEGORIES
@@ -452,7 +454,7 @@ export const SHOP_PRODUCTS: ShopProduct[] = [
       'Basic support removal',
       'Order weight and print details',
     ],
-    image: IMAGES.printing3d,
+    image: IMAGES.bambulaba1,
     createdOrder: 16,
   },
 
